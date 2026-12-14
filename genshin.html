@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="原神——她所眷爱的世界。">
+  <title>原神 · 官方网站</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230d9488'/%3E%3Cpath d='M50 12l10 28 28 10-28 10-10 28-10-28-28-10 28-10z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-scene">
+  <!-- 第二页：整屏图片背景 + 两个热点按钮（点击后实际跳转到 崩坏：星穹铁道 官网） -->
+  <main class="scene" aria-label="原神官网首页画面">
+    <div class="scene-stage">
+      <img class="scene-img" src="assets/genshin-home.jpg" width="2548" height="1407"
+           alt="原神官网首页画面：底部有「PC下载 · 米哈游启动器」与「云·原神一键畅玩」按钮"
+           draggable="false">
+
+      <!-- 热点按钮 1：PC下载（原图位置 x 782-1201，y 1237-1313，外扩一点方便点击） -->
+      <a class="hotspot hotspot-pc" href="https://sr.mihoyo.com/" target="_blank" rel="noopener noreferrer"
+         aria-label="PC下载（米哈游启动器）" title="PC下载">
+        <span class="sr-only">PC下载（米哈游启动器）</span>
+      </a>
+
+      <!-- 热点按钮 2：云·原神一键畅玩（原图位置 x 1347-1766，y 1238-1312） -->
+      <a class="hotspot hotspot-cloud" href="https://sr.mihoyo.com/" target="_blank" rel="noopener noreferrer"
+         aria-label="云·原神一键畅玩" title="云·原神一键畅玩">
+        <span class="sr-only">云·原神一键畅玩</span>
+      </a>
+    </div>
+
+    <!-- 小屏幕上显示的可点击提示与备用按钮 -->
+    <p class="scene-tip">点击图片中的「PC下载」或「云·原神一键畅玩」继续</p>
+    <div class="scene-mobile-actions">
+      <a class="btn btn-gold btn-lg" href="https://sr.mihoyo.com/" target="_blank" rel="noopener noreferrer">PC下载</a>
+      <a class="btn btn-gold btn-lg" href="https://sr.mihoyo.com/" target="_blank" rel="noopener noreferrer">云·原神一键畅玩</a>
+    </div>
+  </main>
+</body>
+</html>
